@@ -1,0 +1,4 @@
+/home/doanthang/Documents/miniproject_emb-ThangDN14/build/CMakeFiles/my_lib.dir
+/home/doanthang/Documents/miniproject_emb-ThangDN14/build/CMakeFiles/main.dir
+/home/doanthang/Documents/miniproject_emb-ThangDN14/build/CMakeFiles/edit_cache.dir
+/home/doanthang/Documents/miniproject_emb-ThangDN14/build/CMakeFiles/rebuild_cache.dir

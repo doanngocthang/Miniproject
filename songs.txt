@@ -1,0 +1,16 @@
+101,Bohemian Rhapsody,Queen,A Night at the Opera,5.55
+102,Don't Stop Me Now,Queen,Jazz,3.29
+103,Another One Bites the Dust,Queen,The Game,3.35
+104,We Will Rock You,Queen,News of the World,2.02
+105,We Are The Champions,Queen,News of the World,3.00
+201,Stairway to Heaven,Led Zeppelin,Led Zeppelin IV,8.02
+202,Black Dog,Led Zeppelin,Led Zeppelin IV,4.54
+203,Immigrant Song,Led Zeppelin,Led Zeppelin III,2.26
+301,Hey Jude,The Beatles,The Beatles (White Album),7.08
+302,Let It Be,The Beatles,Let It Be,4.03
+303,Yesterday,The Beatles,Help!,2.05
+401,Comfortably Numb,Pink Floyd,The Wall,6.23
+402,Wish You Were Here,Pink Floyd,Wish You Were Here,5.34
+403,Another Brick in the Wall,Pink Floyd,The Wall,3.59
+501,Hotel California,Eagles,Hotel California,6.30
+502,Imagine,John Lennon,Imagine,3.03
